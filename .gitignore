@@ -1,0 +1,6 @@
+Manifest.toml
+*.cov
+*.jl.*.cov
+*.jl.mem
+.ipynb_checkpoints/
+data/

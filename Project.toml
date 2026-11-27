@@ -1,0 +1,32 @@
+name = "MealaCore"
+uuid = "7a8b9c10-3d4e-5f6a-8b9c-0d1e2f3a4b5c"
+authors = ["Brandon Himpfen <brandon@brandonhimpfen.com>"]
+version = "0.1.0"
+
+[deps]
+CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
+DBInterface = "a10d1c49-ce27-4219-8d33-6db1a4562965"
+DSP = "717857b8-e6f2-59f4-9121-6e50c889abd2"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
+JSON3 = "0f8b85d8-7281-11e9-16c2-39a750bddbf1"
+Parquet2 = "98572fba-bba0-415d-9556-fa773f872964"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+SQLite = "0aa819cd-b072-5ff4-a722-6bc24af294d9"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+
+[compat]
+CSV = "0.10"
+DBInterface = "2.6"
+DSP = "0.7, 0.8"
+DataFrames = "1.6, 1.7"
+JSON3 = "1.14"
+Parquet2 = "0.2"
+SQLite = "1.6"
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
